@@ -39,7 +39,7 @@ The SQLite database will be created automatically.
 
 ## Author
 
-Anurag Kumar Singh
+Kriti Pandey
 
 ## Project Type
 
